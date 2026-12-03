@@ -9,9 +9,9 @@
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#6d28d9" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0f0b1a" media="(prefers-color-scheme: dark)">
-  <link rel="canonical" href="https://githubbest729.github.io/Milliko/">
+  <link rel="canonical" href="https://cat-has.github.io/miliko/">
 
-  <!-- Manifest (relative so it works under /Milliko/ and on a root domain) -->
+  <!-- Manifest (relative so it works under /miliko/ and on a root domain) -->
   <link rel="manifest" href="manifest.webmanifest">
 
   <!-- Icons -->
@@ -37,8 +37,8 @@
   <meta property="og:site_name" content="Milli Centh">
   <meta property="og:title" content="Milli Centh — Personal Portfolio">
   <meta property="og:description" content="About, skills, featured projects, and contact links for Milli Centh.">
-  <meta property="og:url" content="https://githubbest729.github.io/Milliko/">
-  <meta property="og:image" content="https://raw.githubusercontent.com/githubbest729/Milliko/main/miliko.png">
+  <meta property="og:url" content="https://cat-has.github.io/miliko/">
+  <meta property="og:image" content="https://cat-has.github.io/miliko/assets/images/og.png">
   <meta property="og:image:alt" content="Portrait of Milli Centh">
   <meta property="og:locale" content="en_US">
 
@@ -46,7 +46,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Milli Centh — Personal Portfolio">
   <meta name="twitter:description" content="About, skills, featured projects, and contact links for Milli Centh.">
-  <meta name="twitter:image" content="https://raw.githubusercontent.com/githubbest729/Milliko/main/miliko.png">
+  <meta name="twitter:image" content="https://cat-has.github.io/miliko/assets/images/og.png">
 
   <!-- Theme: set before first paint to avoid a flash -->
   <script>
@@ -56,17 +56,10 @@
         var dark = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches;
         document.documentElement.setAttribute('data-theme', saved || (dark ? 'dark' : 'light'));
       } catch (e) {}
-      window.addEventListener('load', function () {
-        setTimeout(function () {
-          var s = document.getElementById('splash');
-          if (s) s.classList.add('is-hidden');
-          var r = document.querySelectorAll('.reveal');
-          for (var i = 0; i < r.length; i++) r[i].classList.add('is-visible');
-        }, 4000);
-      });
     })();
   </script>
 
+  <link rel="preload" as="image" href="assets/images/miliko.png" fetchpriority="high">
   <link rel="stylesheet" href="styles.css">
 
   <noscript><style>.splash{display:none!important}.reveal{opacity:1!important;transform:none!important}</style></noscript>
@@ -77,11 +70,11 @@
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Milli Centh",
-    "url": "https://githubbest729.github.io/Milliko/",
-    "image": "https://raw.githubusercontent.com/githubbest729/Milliko/main/miliko.png",
+    "url": "https://cat-has.github.io/miliko/",
+    "image": "https://cat-has.github.io/miliko/assets/images/og.png",
     "sameAs": [
       "https://www.facebook.com/millicenthluyas.smith",
-      "https://github.com/githubbest729/Milliko"
+      "https://github.com/cat-has/miliko"
     ]
   }
   </script>
@@ -146,6 +139,7 @@
           <div class="hero__frame">
             <img id="hero-img"
                  src="assets/images/miliko.png"
+                 data-fallback="https://raw.githubusercontent.com/cat-has/miliko/main/assets/images/miliko.png"
                  alt="Portrait of Milli Centh"
                  width="480" height="480"
                  fetchpriority="high" decoding="async">
@@ -214,7 +208,7 @@
         <p class="prose">The best way to reach me is on Facebook. You can also find the source of this site on GitHub.</p>
         <ul class="socials">
           <li><a class="btn btn--accent" href="https://www.facebook.com/millicenthluyas.smith" target="_blank" rel="noopener noreferrer">Message me on Facebook&nbsp;↗</a></li>
-          <li><a class="btn btn--ghost" href="https://github.com/githubbest729/Milliko" target="_blank" rel="noopener noreferrer">View on GitHub&nbsp;↗</a></li>
+          <li><a class="btn btn--ghost" href="https://github.com/cat-has/miliko" target="_blank" rel="noopener noreferrer">View on GitHub&nbsp;↗</a></li>
           <li><button id="share-btn" class="btn btn--ghost" type="button" hidden>Share this site</button></li>
         </ul>
       </div>

@@ -6,8 +6,8 @@
 
 const FALLBACK_CONFIG = {
   siteName: 'Milli Centh',
-  siteUrl: 'https://githubbest729.github.io/Milliko/',
-  basePath: '/Milliko/',
+  siteUrl: 'https://cat-has.github.io/miliko/',
+  basePath: '/miliko/',
   features: { darkMode: true, animations: true, installPrompt: true, share: true }
 };
 

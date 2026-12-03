@@ -1,0 +1,6 @@
+/* TEAM */
+Owner: Milli Centh
+Site: https://cat-has.github.io/miliko/
+
+/* SITE */
+Standards: HTML5, CSS3, ES modules, Service Worker, Web App Manifest

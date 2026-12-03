@@ -62,7 +62,7 @@
   });
 
   window.addEventListener('load', function () {
-    // Relative URL + default scope = directory of the worker (/Milliko/ on GitHub Pages, / on a custom domain).
+    // Relative URL + default scope = directory of the worker (/miliko/ on GitHub Pages, / on a custom domain).
     navigator.serviceWorker
       .register(SW_FILE, { updateViaCache: 'none' })
       .then(function (reg) {

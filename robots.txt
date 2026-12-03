@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cat-has.github.io/miliko/sitemap.xml

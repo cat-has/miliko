@@ -1,0 +1,6 @@
+{
+  "siteName": "Milli Centh",
+  "siteUrl": "https://cat-has.github.io/miliko/",
+  "basePath": "/miliko/",
+  "features": { "darkMode": true, "animations": true, "installPrompt": true, "share": true }
+}

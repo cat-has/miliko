@@ -1,0 +1,24 @@
+{
+  "tagline": "Welcome to my personal corner of the web — who I am, what I do, and what I’m proud of.",
+  "about": [
+    "I’m Milli Centh. This portfolio is where I share a little about myself, the things I’m good at, and the work I’m proud of.",
+    "Edit data/portfolio.json to replace this text, the skills, projects, timeline and testimonials with your own."
+  ],
+  "skills": ["Communication", "Creativity", "Teamwork", "Problem solving", "Organization"],
+  "highlights": [
+    { "icon": "✨", "title": "Creative mindset", "text": "Turning ideas into something people enjoy." },
+    { "icon": "🤝", "title": "People first", "text": "Building friendly, lasting connections." },
+    { "icon": "🎯", "title": "Focused", "text": "Following projects through from start to finish." }
+  ],
+  "projects": [
+    { "id": "p1", "title": "Sample project one", "summary": "A short description of your first featured project.", "description": "Replace this with a longer description of the project, your role, and the outcome.", "tags": ["Sample", "Design"], "link": "" },
+    { "id": "p2", "title": "Sample project two", "summary": "A short description of your second featured project.", "description": "Replace this with a longer description of the project, your role, and the outcome.", "tags": ["Sample", "Community"], "link": "" },
+    { "id": "p3", "title": "Sample project three", "summary": "A short description of your third featured project.", "description": "Replace this with a longer description of the project, your role, and the outcome.", "tags": ["Sample"], "link": "" }
+  ],
+  "timeline": [
+    { "date": "2026", "title": "Launched this portfolio", "text": "Published an installable personal site." }
+  ],
+  "testimonials": [
+    { "quote": "Add a kind word from a friend, teacher, or colleague here.", "author": "Someone who knows you" }
+  ]
+}

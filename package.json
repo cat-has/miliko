@@ -1,0 +1,16 @@
+{
+  "name": "milliko",
+  "version": "1.0.0",
+  "description": "Milli Centh personal portfolio PWA",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "assets": "node scripts/generate-assets.js",
+    "serve": "npx --yes serve . -l 5173",
+    "test": "node --test tests/pwa.test.js"
+  },
+  "devDependencies": {
+    "sharp": "^0.33.5"
+  },
+  "license": "MIT"
+}

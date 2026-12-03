@@ -5,7 +5,7 @@
    - Static assets / JSON / images: stale-while-revalidate
    - Versioned cache cleanup on activate
    All URLs resolve against the SW scope, so this works under
-   /Milliko/ on GitHub Pages and on a root custom domain.
+   /miliko/ on GitHub Pages and on a root custom domain.
    ========================================================== */
 
 const VERSION = 'v1.0.0';
@@ -49,7 +49,12 @@ const OPTIONAL_ASSETS = [
   'icons/icon-maskable-192.png',
   'icons/icon-maskable-512.png',
   'icons/favicon-32x32.png',
-  'assets/images/miliko.png'
+  'assets/images/miliko.png',
+  'assets/images/miliko.webp',
+  'icons/favicon-16x16.png',
+  'icons/favicon-48x48.png',
+  'privacy-policy.html',
+  'terms.html'
 ].map(url);
 
 const OFFLINE_URL = url('offline.html');
