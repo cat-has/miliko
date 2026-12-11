@@ -1,32 +1,97 @@
 {
-  "tagline": "Welcome to my personal corner of the web — who I am, what I do, and what I’m proud of.",
+  "tagline": "Welcome to my corner of the web — a student from Dumaguete City sharing who I am and what I love making.",
   "about": [
-    "I’m Milli Centh. This is a sample introduction about who I am and what I care about.",
-    "This second sample paragraph is where I talk about my interests, my goals, and what I enjoy doing.",
-    "This third sample paragraph invites people to get in touch."
+    "Hi, I'm Milli Centh — friends also call me Mill. I'm based in Dumaguete City, Negros Oriental, Philippines.",
+    "I studied at Negros Oriental State University (NORSU) Main Campus 1 in Dumaguete, and before that at Don Emilio Macias Memorial National High School.",
+    "I love sharing moments through short videos and reels. Scroll down to watch them, or message me on Facebook to say hi."
   ],
-  "skills": ["Sample skill 1", "Sample skill 2", "Sample skill 3", "Sample skill 4", "Sample skill 5", "Sample skill 6", "Sample skill 7", "Sample skill 8"],
+  "skills": [
+    "Video & reels",
+    "Social media",
+    "Creativity",
+    "Communication",
+    "Teamwork",
+    "Time management",
+    "Storytelling",
+    "Content creation"
+  ],
   "highlights": [
-    { "icon": "✨", "title": "Sample highlight one", "text": "A short sample sentence about this strength." },
-    { "icon": "🤝", "title": "Sample highlight two", "text": "A short sample sentence about this strength." },
-    { "icon": "🎯", "title": "Sample highlight three", "text": "A short sample sentence about this strength." }
+    {
+      "icon": "🎓",
+      "title": "Student at NORSU",
+      "text": "Studying at Negros Oriental State University, Main Campus 1 in Dumaguete."
+    },
+    {
+      "icon": "🎬",
+      "title": "Reel maker",
+      "text": "I turn everyday moments into short videos that make people smile."
+    },
+    {
+      "icon": "📍",
+      "title": "Dumaguete City",
+      "text": "Based in the City of Gentle People in Negros Oriental."
+    }
   ],
   "projects": [
-    { "id": "p1", "title": "Sample project one", "summary": "A short sample description of project one.", "description": "Sample long description of project one: what it is, my role, and the result.", "tags": ["Sample", "Design"], "link": "" },
-    { "id": "p2", "title": "Sample project two", "summary": "A short sample description of project two.", "description": "Sample long description of project two: what it is, my role, and the result.", "tags": ["Sample", "Community"], "link": "" },
-    { "id": "p3", "title": "Sample project three", "summary": "A short sample description of project three.", "description": "Sample long description of project three: what it is, my role, and the result.", "tags": ["Sample", "Business"], "link": "" },
-    { "id": "p4", "title": "Sample project four", "summary": "A short sample description of project four.", "description": "Sample long description of project four: what it is, my role, and the result.", "tags": ["Sample", "Design"], "link": "" },
-    { "id": "p5", "title": "Sample project five", "summary": "A short sample description of project five.", "description": "Sample long description of project five: what it is, my role, and the result.", "tags": ["Sample", "Community"], "link": "" },
-    { "id": "p6", "title": "Sample project six", "summary": "A short sample description of project six.", "description": "Sample long description of project six: what it is, my role, and the result.", "tags": ["Sample", "Business"], "link": "" }
+    {
+      "id": "reels",
+      "title": "My reels",
+      "summary": "A collection of short videos I've shared on Facebook.",
+      "description": "Sixteen reels you can watch right on this page: moments with family and friends, fun filters, and everyday life.",
+      "tags": [
+        "Video",
+        "Social"
+      ],
+      "link": "https://www.facebook.com/millicenthluyas.smith"
+    },
+    {
+      "id": "portfolio-pwa",
+      "title": "This portfolio app",
+      "summary": "An installable, offline-ready personal website.",
+      "description": "A Progressive Web App built with plain HTML, CSS and JavaScript. It works offline, installs to your home screen, and has light and dark mode.",
+      "tags": [
+        "Web",
+        "PWA"
+      ],
+      "link": "https://github.com/cat-has/miliko"
+    },
+    {
+      "id": "school-sample",
+      "title": "School project (sample)",
+      "summary": "Replace this with a school project you're proud of.",
+      "description": "Describe the project, your role, who it helped and what you learned. Add a link if it is public.",
+      "tags": [
+        "School",
+        "Sample"
+      ],
+      "link": ""
+    }
   ],
   "timeline": [
-    { "date": "2026", "title": "Sample milestone three", "text": "A short sample sentence about this milestone." },
-    { "date": "2025", "title": "Sample milestone two", "text": "A short sample sentence about this milestone." },
-    { "date": "2024", "title": "Sample milestone one", "text": "A short sample sentence about this milestone." }
+    {
+      "date": "High school",
+      "title": "Don Emilio Macias Memorial National High School",
+      "text": "Completed my high school years here."
+    },
+    {
+      "date": "College",
+      "title": "Negros Oriental State University, Main Campus 1",
+      "text": "Studying in Dumaguete City."
+    },
+    {
+      "date": "2026",
+      "title": "Launched this portfolio",
+      "text": "Published my first installable personal website."
+    }
   ],
   "testimonials": [
-    { "quote": "This is a sample kind word from a friend.", "author": "Sample Friend" },
-    { "quote": "This is a sample kind word from a teacher.", "author": "Sample Teacher" },
-    { "quote": "This is a sample kind word from a colleague.", "author": "Sample Colleague" }
+    {
+      "quote": "Sample: replace this with a kind word from a friend or classmate.",
+      "author": "A friend (sample)"
+    },
+    {
+      "quote": "Sample: replace this with a kind word from a teacher.",
+      "author": "A teacher (sample)"
+    }
   ]
 }
