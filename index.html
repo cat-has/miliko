@@ -1,11 +1,15 @@
 <!doctype html>
-<html lang="en" data-theme="light">
+<html lang="en" dir="ltr" data-theme="light">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Milli Centh — Personal Portfolio</title>
   <meta name="description" content="Personal portfolio of Milli Centh: about, skills, featured projects, and ways to get in touch.">
   <meta name="author" content="Milli Centh">
+  <meta name="application-name" content="Milli Centh">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="format-detection" content="telephone=no">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#6d28d9" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0f0b1a" media="(prefers-color-scheme: dark)">
@@ -32,23 +36,28 @@
   <meta name="msapplication-TileImage" content="icons/mstile-150x150.png">
   <meta name="msapplication-config" content="browserconfig.xml">
 
-  <!-- Open Graph -->
+  <!-- Open Graph (crawlers need absolute URLs; og-image.png is created by `npm run assets`) -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Milli Centh">
   <meta property="og:title" content="Milli Centh — Personal Portfolio">
   <meta property="og:description" content="About, skills, featured projects, and contact links for Milli Centh.">
   <meta property="og:url" content="https://cat-has.github.io/miliko/">
-  <meta property="og:image" content="https://cat-has.github.io/miliko/assets/images/og.png">
-  <meta property="og:image:alt" content="Portrait of Milli Centh">
+  <meta property="og:image" content="https://cat-has.github.io/miliko/assets/images/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Milli Centh — personal portfolio">
   <meta property="og:locale" content="en_US">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Milli Centh — Personal Portfolio">
   <meta name="twitter:description" content="About, skills, featured projects, and contact links for Milli Centh.">
-  <meta name="twitter:image" content="https://cat-has.github.io/miliko/assets/images/og.png">
+  <meta name="twitter:image" content="https://cat-has.github.io/miliko/assets/images/og-image.png">
+  <meta name="twitter:image:alt" content="Milli Centh — personal portfolio">
 
-  <!-- Theme: set before first paint to avoid a flash -->
+  <!-- Theme: set before first paint to avoid a flash.
+       Also a failsafe: if app.js fails to load, never leave the splash or hidden sections stuck. -->
   <script>
     (function () {
       try {
@@ -56,6 +65,14 @@
         var dark = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches;
         document.documentElement.setAttribute('data-theme', saved || (dark ? 'dark' : 'light'));
       } catch (e) {}
+      window.addEventListener('load', function () {
+        setTimeout(function () {
+          var s = document.getElementById('splash');
+          if (s) s.classList.add('is-hidden');
+          var r = document.querySelectorAll('.reveal');
+          for (var i = 0; i < r.length; i++) r[i].classList.add('is-visible');
+        }, 4000);
+      });
     })();
   </script>
 
@@ -64,17 +81,30 @@
 
   <noscript><style>.splash{display:none!important}.reveal{opacity:1!important;transform:none!important}</style></noscript>
 
-  <!-- JSON-LD Person schema -->
+  <!-- JSON-LD: Person + WebSite -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Milli Centh",
-    "url": "https://cat-has.github.io/miliko/",
-    "image": "https://cat-has.github.io/miliko/assets/images/og.png",
-    "sameAs": [
-      "https://www.facebook.com/millicenthluyas.smith",
-      "https://github.com/cat-has/miliko"
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://cat-has.github.io/miliko/#person",
+        "name": "Milli Centh",
+        "url": "https://cat-has.github.io/miliko/",
+        "image": "https://cat-has.github.io/miliko/assets/images/miliko.png",
+        "sameAs": [
+          "https://www.facebook.com/millicenthluyas.smith",
+          "https://github.com/cat-has/miliko"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cat-has.github.io/miliko/#website",
+        "url": "https://cat-has.github.io/miliko/",
+        "name": "Milli Centh — Personal Portfolio",
+        "inLanguage": "en",
+        "publisher": { "@id": "https://cat-has.github.io/miliko/#person" }
+      }
     ]
   }
   </script>
@@ -132,7 +162,7 @@
           <div class="hero__cta">
             <a class="btn btn--accent" href="#projects">View my work</a>
             <a class="btn btn--ghost" href="#contact">Get in touch</a>
-            <a class="btn btn--ghost" href="https://www.facebook.com/millicenthluyas.smith" target="_blank" rel="noopener noreferrer">Facebook&nbsp;↗</a>
+            <a class="btn btn--ghost" href="https://www.facebook.com/millicenthluyas.smith" target="_blank" rel="noopener noreferrer">Facebook&nbsp;<span aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a>
           </div>
         </div>
         <figure class="hero__figure reveal">
@@ -178,7 +208,7 @@
         <div class="toolbar">
           <label class="search" for="project-search">
             <span class="visually-hidden">Search projects</span>
-            <input id="project-search" type="search" placeholder="Search projects…" autocomplete="off">
+            <input id="project-search" type="search" placeholder="Search projects…" autocomplete="off" enterkeyhint="search">
           </label>
           <div id="project-filters" class="filters" role="group" aria-label="Filter projects by tag"></div>
         </div>
@@ -207,8 +237,8 @@
         <h2 id="contact-title">Let&rsquo;s connect</h2>
         <p class="prose">The best way to reach me is on Facebook. You can also find the source of this site on GitHub.</p>
         <ul class="socials">
-          <li><a class="btn btn--accent" href="https://www.facebook.com/millicenthluyas.smith" target="_blank" rel="noopener noreferrer">Message me on Facebook&nbsp;↗</a></li>
-          <li><a class="btn btn--ghost" href="https://github.com/cat-has/miliko" target="_blank" rel="noopener noreferrer">View on GitHub&nbsp;↗</a></li>
+          <li><a class="btn btn--accent" href="https://www.facebook.com/millicenthluyas.smith" target="_blank" rel="noopener noreferrer">Message me on Facebook&nbsp;<span aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a></li>
+          <li><a class="btn btn--ghost" href="https://github.com/cat-has/miliko" target="_blank" rel="noopener noreferrer">View on GitHub&nbsp;<span aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a></li>
           <li><button id="share-btn" class="btn btn--ghost" type="button" hidden>Share this site</button></li>
         </ul>
       </div>
@@ -221,21 +251,21 @@
       <ul class="footer__links">
         <li><a href="privacy-policy.html">Privacy</a></li>
         <li><a href="terms.html">Terms</a></li>
-        <li><a href="#top">Back to top ↑</a></li>
+        <li><a href="#top">Back to top <span aria-hidden="true">↑</span></a></li>
       </ul>
     </div>
   </footer>
 
   <!-- Project modal -->
-  <dialog id="project-modal" class="modal" aria-labelledby="modal-title">
+  <dialog id="project-modal" class="modal" aria-labelledby="modal-title" aria-describedby="modal-desc">
     <form method="dialog" class="modal__close-wrap">
-      <button class="icon-btn" aria-label="Close dialog">✕</button>
+      <button class="icon-btn" type="submit" aria-label="Close dialog"><span aria-hidden="true">✕</span></button>
     </form>
     <div class="modal__body">
       <h3 id="modal-title"></h3>
       <p id="modal-desc"></p>
-      <ul id="modal-tags" class="chips chips--small"></ul>
-      <p id="modal-link-wrap"><a id="modal-link" class="btn btn--accent" target="_blank" rel="noopener noreferrer" hidden>Open project&nbsp;↗</a></p>
+      <ul id="modal-tags" class="chips chips--small" aria-label="Tags"></ul>
+      <p id="modal-link-wrap"><a id="modal-link" class="btn btn--accent" target="_blank" rel="noopener noreferrer" hidden>Open project&nbsp;<span aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a></p>
     </div>
   </dialog>
 
