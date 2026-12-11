@@ -1,1 +1,22 @@
-{ "enabled": false, "provider": "none", "note": "Analytics is off. No tracking scripts are loaded by this site." }
+{
+  "enabled": false,
+  "provider": "none",
+  "supportedProviders": ["none", "plausible", "umami", "goatcounter", "custom"],
+  "privacy": {
+    "respectDoNotTrack": true,
+    "respectGlobalPrivacyControl": true,
+    "anonymizeIp": true,
+    "useCookies": false,
+    "collectPersonalData": false,
+    "requireConsent": false
+  },
+  "settings": {
+    "siteId": "",
+    "domain": "",
+    "scriptUrl": "",
+    "endpoint": "",
+    "trackOutboundLinks": false,
+    "excludePaths": ["/404.html", "/offline.html", "/loading.html"]
+  },
+  "note": "Analytics is off. No tracking scripts are loaded by this site. To enable it: pick a privacy-friendly provider, fill in settings, set enabled to true, set features.analytics to true in data/feature-flags.json, load the script only when both are true, and update privacy-policy.html to match. Add the provider's host to your Content-Security-Policy and, for offline use, make sure the service worker does not cache it."
+}
