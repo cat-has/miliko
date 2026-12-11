@@ -103,6 +103,7 @@
     }
     .reel__hint { font-size: .85rem; font-weight: 600; color: var(--text-muted); }
     .reel__open { font-size: .85rem; font-weight: 600; }
+    a.reel__play { text-decoration: none; }
   </style>
 
   <noscript><style>.splash{display:none!important}.reveal{opacity:1!important;transform:none!important}</style></noscript>
@@ -472,6 +473,26 @@
 
   <script>
     // Reels: load Facebook's player only when a card is tapped.
+    // Reels Facebook refuses to embed (music/copyright, or not public) go in LINK_ONLY by number (1-16):
+    // they become "Watch on Facebook" link cards instead of a broken player.
+    var LINK_ONLY = [4, 5, 7];
+    document.querySelectorAll('.reel').forEach(function (card, i) {
+      if (LINK_ONLY.indexOf(i + 1) === -1) return;
+      var btn = card.querySelector('.reel__play');
+      var open = card.querySelector('.reel__open');
+      if (!btn || !open) return;
+      var link = document.createElement('a');
+      link.className = 'reel__play';
+      link.href = open.href;
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+      link.innerHTML = '<span class="reel__num" aria-hidden="true">' + String(i + 1).padStart(2, '0') + '</span>' +
+        '<span class="reel__icon" aria-hidden="true">\u2197</span>' +
+        '<span class="reel__hint">Watch on Facebook</span>' +
+        '<span class="visually-hidden">Reel ' + (i + 1) + ' (opens in a new tab)</span>';
+      btn.replaceWith(link);
+      open.hidden = true;
+    });
     document.addEventListener('click', function (e) {
       var btn = e.target.closest && e.target.closest('.reel__play');
       if (!btn) return;
