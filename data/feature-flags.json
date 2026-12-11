@@ -1,1 +1,9 @@
-{ "darkMode": true, "animations": true, "installPrompt": true, "share": true, "analytics": false }
+{
+  "darkMode": true,
+  "animations": true,
+  "installPrompt": true,
+  "share": true,
+  "webWorkerSearch": true,
+  "analytics": false,
+  "wasm": false
+}
